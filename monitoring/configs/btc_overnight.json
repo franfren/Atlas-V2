@@ -1,0 +1,22 @@
+{
+  "name": "BTC Overnight",
+  "brief": "BTC_Overnight_V4_Brief.docx",
+  "deployed_date": "TBD",
+  "monitoring_active": false,
+  "is_baseline": {
+    "sharpe_monthly":          0.0,
+    "cagr":                    0.0,
+    "max_drawdown":            0.0,
+    "win_rate":                0.0,
+    "longest_underwater_days": 0,
+    "trade_count":             0,
+    "avg_trade_pnl":           0.0
+  },
+  "pnl_format": "daily",
+  "sample_size_guards": {
+    "min_months_for_sharpe_alert":  6,
+    "min_trades_for_winrate_alert": 20,
+    "min_trades_for_tstat_alert":   20
+  },
+  "threshold_overrides": {}
+}
