@@ -1,0 +1,22 @@
+{
+  "name": "Production",
+  "description": "THE portfolio. Only fully Approved strategies enter (IC policy 2026-05-23). Watchlist strategies are NOT in the portfolio until promoted to Approved by IC §C sign-off (2 of 3 IC). Weights computed via Equal Risk Contribution (ERC) on the full covariance matrix, rebalanced monthly on a trailing 90-day window.",
+  "weighting_method": "erc",
+  "rolling": true,
+  "lookback_days": 90,
+  "rebal_freq": "ME",
+  "sleeves": [
+    {
+      "id": "A1",
+      "name": "BTC Overnight (Combined OR)",
+      "pnl_source": "csv:a1_btc_combined_or_daily_pnl.csv",
+      "notes": "Approved 2026-03. Brief: BTC_Combined_OR_Brief.docx. Spec: Mon-Thu only; signal fires if EITHER 9:30AM-4PM ET return < -0.5% OR 2-4PM ET return < -0.5%; entry at 4:00 PM ET, exit at 6:30 PM ET; 1.5x leverage; 3 bps/leg cost (CME BTC futures). P&L reconstructed from minute data per the brief spec in _reconstruct_a1_combined_or.py — replace with live P&L when monitoring/pnl_data populates."
+    },
+    {
+      "id": "A2",
+      "name": "Fear Flush",
+      "pnl_source": "csv:a2_fear_flush_proxy_daily_pnl.csv",
+      "notes": "Approved 2026-05-19. P&L is a mechanism-faithful proxy (skew_z<-1 AND fr_z14<-1, 3-day hold) reconstructed in _phase1_harness — replace with deployed live P&L when monitoring/pnl_data populates."
+    }
+  ]
+}
